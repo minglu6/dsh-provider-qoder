@@ -3,7 +3,7 @@
   "version": "0.1.2",
   "description": "Qoder CN adapter plugin for DeepSeek Harness: COSY-signed, WAF-encoded streaming against gateway.qoder.com.cn",
   "type": "module",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "publishConfig": {
     "access": "public"
   },
