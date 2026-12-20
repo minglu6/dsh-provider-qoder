@@ -91,4 +91,4 @@ The build emits the Host adapter and a lazy-CJS browser bundle under `dist/`. Bo
 
 ## License
 
-MIT
+MITNC-1.0 (MIT + NO CLAUDE License)
